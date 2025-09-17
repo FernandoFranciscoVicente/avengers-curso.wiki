@@ -1,0 +1,1 @@
+# Establecer líneamientos en los nombres de variables, uso de nomenclatura y uso de PR's
